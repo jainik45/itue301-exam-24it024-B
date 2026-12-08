@@ -1,0 +1,10 @@
+Measured against http://localhost:5000/api/v1/hubs (MongoDB Atlas):
+MISS 1: 129.98 ms (X-Cache: MISS)
+MISS 2: 121.22 ms (X-Cache: MISS)
+MISS 3: 118.44 ms (X-Cache: MISS)
+MISS Average: 123.21 ms
+
+HIT 1: 5.62 ms (X-Cache: HIT)
+HIT 2: 2.62 ms (X-Cache: HIT)
+HIT 3: 2.36 ms (X-Cache: HIT)
+HIT Average: 3.53 ms
